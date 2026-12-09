@@ -1,0 +1,12 @@
+campaign_name,channel,market,campaign_type
+UK_Meta_Prospecting,Meta,UK,Prospecting
+UK_PMax_Travel,Google Ads,UK,PMax
+UK_Search_Brand,Google Ads,UK,Search - Brand
+UK_Search_Flights_Exact,Google Ads,UK,Search - Generic
+US_Display_Remarketing,Google Ads,US,Display
+US_Meta_Prospecting,Meta,US,Prospecting
+US_Meta_Retargeting,Meta,US,Retargeting
+US_PMax_Travel,Google Ads,US,PMax
+US_Search_Brand,Google Ads,US,Search - Brand
+US_Search_Flights_Exact,Google Ads,US,Search - Generic
+US_Search_Hotels_Broad,Google Ads,US,Search - Generic
